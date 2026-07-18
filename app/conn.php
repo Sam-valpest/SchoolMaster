@@ -1,15 +1,24 @@
 <?php
-$servername = "schoolmaster.top";
-$username = "schoolma_rootsm";
-$password = "S)m1%MsAquUK~wMa";
-$dbname = "schoolma_database";
+
+$servername = "localhost";
+$username   = "TU_USUARIO";
+$password   = "TU_CONTRASEÑA";
+$dbname     = "NOMBRE_BASE_DATOS";
 
 try {
-  $conn = new PDO("mysql:host=$servername;dbname=$dbname;charset=utf8mb4", $username, $password);
-  // set the PDO error mode to exception
-  $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-  //echo "Connected successfully";
+
+    $conn = new PDO(
+        "mysql:host=$servername;dbname=$dbname;charset=utf8mb4",
+        $username,
+        $password
+    );
+
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
 } catch(PDOException $e) {
-  // echo "Connection failed: " . $e->getMessage();
+
+    // Manejo de errores
+
 }
+
 ?>
