@@ -1,0 +1,107 @@
+#main {
+    position: relative;
+    background-image: url('../media/background.webp');
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    width: auto;
+    display: flex;
+    color: white;
+    justify-content: left;
+    align-items: center;
+    overflow: hidden;
+}
+
+#main .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+#main .contenido {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: left;
+}
+
+.custom-navbar {
+    transition: all 0.4s ease;
+    background-color: rgba(242, 242, 240, 0.2);
+    border-radius: 50px;
+    margin: 10px 40px;
+    padding: 10px 20px;
+    backdrop-filter: blur(5px);
+}
+
+.nav-scrolled {
+    background-color: rgba(242, 242, 240, 0.85);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content {
+    border: none !important;
+}
+
+.caja {
+    background-color: white;
+}
+
+/* Estilos generales para las secciones de contenido */
+.grow-section {
+    transition: transform 0.2s ease-in-out;
+    padding: 2rem !important;
+}
+
+@media (max-width: 768px) {
+    .display-3 {
+        font-size: 2rem !important;
+    }
+
+    .grow-section {
+        padding: 1rem !important;
+        margin-bottom: 1rem !important;
+    }
+
+    .caja {
+        margin-bottom: 2rem;
+    }
+}
+
+/* Estilo para el título de la Comunidad SchoolMaster */
+.community-title {
+    text-align: center;
+    margin-bottom: 4rem;
+    margin-top: 4rem;
+    color: #008B9D;
+    font-size: clamp(2rem, 5vw, 3rem);
+    text-wrap: balance;
+}
+
+/* Estilos para la animación de scroll (deslizamiento) */
+.slide-up {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.slide-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Efecto de levantamiento al pasar el cursor (hover) */
+.grow-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Efecto de presión al hacer clic (active) */
+.grow-section:active {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+}

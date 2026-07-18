@@ -1,0 +1,106 @@
+/* Altura total de la pantalla */
+html,
+body {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Sidebar lateral izquierda fija */
+.sidebar {
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    background-color: #0D208C;
+    padding-top: 1rem;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+/* Contenido principal al lado derecho de la sidebar */
+main {
+    margin-top: 0;
+    margin-left: 250px;
+    padding: 1rem;
+}
+
+/* Sidebar oculta en pantallas pequeñas */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    /* Añade un padding superior al main para que el contenido no quede debajo del navbar */
+}
+
+.hover-grow-shadow {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    border: 2px solid transparent;
+    color: inherit;
+    will-change: transform;
+    position: relative;
+    z-index: 1;
+}
+
+.hover-grow-shadow:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    border-color: #008B9D !important;
+    color: #008B9D !important;
+    z-index: 2;
+}
+
+.hover-grow-shadow:hover * {
+    color: #008B9D !important;
+}
+
+.custom-highlight {
+    border: 2px solid #008B9D !important;
+}
+
+.custom-highlight a,
+.custom-highlight a:hover,
+.custom-highlight i {
+    color: #008B9D !important;
+}
+
+/* Icono de la flecha rotando */
+.transition-icon {
+    transition: transform 0.3s ease;
+}
+
+[aria-expanded="true"] .transition-icon {
+    transform: rotate(180deg);
+}
+
+/* Estilo para el logo y el texto en el sidebar */
+.sidebar-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 1rem;
+}
+
+.sidebar-header h2 {
+    text-align: center;
+}
+
+.navbar-mobile {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1030;
+    background-color: #0D208C;
+    color: white;
+}
+
+
+
